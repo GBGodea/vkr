@@ -4,11 +4,11 @@
 
 | Проверка | Требование | Статус JBMC |
 |---|---|---|
-| base | BASE_VALID_STATE | SUCCESS |
-| base | BASE_EMPTY | SUCCESS |
-| step | STEP_NONNEGATIVE | SUCCESS |
-| step | STEP_CLOSED_STATE | SUCCESS |
-| step | TRANSFER_CONSERVATION | SUCCESS |
-| step | BLOCKED_REQUEST_REJECTED | SUCCESS |
+| Базис | BASE_VALID_STATE | SUCCESS |
+| Базис | BASE_EMPTY | SUCCESS |
+| Шаг | STEP_NONNEGATIVE | SUCCESS |
+| Шаг | STEP_CLOSED_STATE | SUCCESS |
+| Шаг | TRANSFER_CONSERVATION | SUCCESS |
+| Шаг | BLOCKED_REQUEST_REJECTED | SUCCESS |
 
 Итог: базис и шаг подтверждены.
