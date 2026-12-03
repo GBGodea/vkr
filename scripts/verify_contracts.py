@@ -13,7 +13,12 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def run_jbmc(jbmc, harness, entry, classpath, unwind, timeout, raw_dir):
-    command = [jbmc, harness, "--classpath", classpath, "--function", harness + "." + entry,
+    # JBMC on Windows can fail to read absolute classpaths with non-ASCII names.
+    entries = []
+    for item in classpath.split(os.pathsep):
+        path = Path(item)
+        entries.append(str(path.relative_to(ROOT)) if path.is_absolute() and path.is_relative_to(ROOT) else item)
+    command = [jbmc, harness, "--classpath", os.pathsep.join(entries), "--function", harness + "." + entry,
                "--unwind", str(unwind), "--unwinding-assertions", "--json-ui", "--trace"]
     started = time.perf_counter()
     raw_path = raw_dir / (harness + "." + entry + ".json")
@@ -120,7 +125,7 @@ def markdown(report):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--jbmc", default="jbmc")
+    parser.add_argument("--jbmc", default=os.environ.get("JBMC", "jbmc"))
     parser.add_argument("--manifest", type=Path, default=ROOT / "bank-application/target/classes/META-INF/formal-verification/manifest.json")
     parser.add_argument("--output", type=Path, default=ROOT / "bank-application/target/verification-results")
     parser.add_argument("--classpath", default=os.pathsep.join(["bank-application/target/classes", "formal-verification-core/target/classes"]))

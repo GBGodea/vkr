@@ -1,0 +1,40 @@
+package experiment;
+
+import com.example.bank.domain.BankArithmetic;
+import net.jqwik.api.ForAll;
+import net.jqwik.api.Property;
+import net.jqwik.api.constraints.LongRange;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+public class PropertyChecks__RUN__ {
+    private static final long MAX = 1_000_000_000_000L;
+
+    @Property(tries = 1000, seed = "__SEED__")
+    void deposit(@ForAll @LongRange(min = 0, max = MAX) long balance,
+                 @ForAll @LongRange(min = 1, max = MAX) long amount) {
+        long result = BankArithmetic.deposit(balance, amount);
+        assertEquals(balance + amount, result);
+        assertTrue(result >= 0);
+    }
+
+    @Property(tries = 1000, seed = "__SEED__")
+    void withdraw(@ForAll @LongRange(min = 1, max = MAX) long balance,
+                  @ForAll @LongRange(min = 0, max = MAX - 1) long draw) {
+        long amount = draw % balance + 1;
+        long result = BankArithmetic.withdraw(balance, amount);
+        assertEquals(balance - amount, result);
+        assertTrue(result >= 0);
+    }
+
+    @Property(tries = 1000, seed = "__SEED__")
+    void transfer(@ForAll @LongRange(min = 1, max = MAX) long source,
+                  @ForAll @LongRange(min = 0, max = MAX) long target,
+                  @ForAll @LongRange(min = 0, max = MAX - 1) long draw) {
+        long amount = draw % source + 1;
+        long[] result = BankArithmetic.transfer(source, target, amount);
+        assertArrayEquals(new long[] {source - amount, target + amount}, result);
+        assertEquals(source + target, result[0] + result[1]);
+        assertTrue(result[0] >= 0 && result[1] >= 0);
+    }
+}

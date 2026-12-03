@@ -15,6 +15,10 @@
     <name>bank-mvp</name>
     <description>Minimal Spring Boot banking MVP</description>
 
+    <properties>
+        <verification.python>python</verification.python>
+    </properties>
+
     <dependencies>
         <dependency>
             <groupId>com.example</groupId>
@@ -57,6 +61,31 @@
             <plugin>
                 <groupId>org.springframework.boot</groupId>
                 <artifactId>spring-boot-maven-plugin</artifactId>
+            </plugin>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+                <executions>
+                    <execution>
+                        <id>verify-bank-induction</id>
+                        <phase>verify</phase>
+                        <goals><goal>exec</goal></goals>
+                        <configuration>
+                            <executable>${verification.python}</executable>
+                            <arguments><argument>${project.basedir}/../scripts/verify_induction.py</argument></arguments>
+                        </configuration>
+                    </execution>
+                    <execution>
+                        <id>verify-arithmetic-contracts</id>
+                        <phase>verify</phase>
+                        <goals><goal>exec</goal></goals>
+                        <configuration>
+                            <executable>${verification.python}</executable>
+                            <arguments><argument>${project.basedir}/../scripts/verify_contracts.py</argument></arguments>
+                        </configuration>
+                    </execution>
+                </executions>
             </plugin>
         </plugins>
     </build>
