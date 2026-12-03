@@ -1,0 +1,190 @@
+{
+  "D01": {
+    "inputs": [
+      0,
+      1
+    ],
+    "reference": "1",
+    "variant": "-1",
+    "compile_seconds": 0.713482900056988
+  },
+  "D02": {
+    "inputs": [
+      0,
+      1
+    ],
+    "reference": "1",
+    "variant": "0",
+    "compile_seconds": 0.7634516998659819
+  },
+  "D03": {
+    "inputs": [
+      0,
+      1
+    ],
+    "reference": "1",
+    "variant": "2",
+    "compile_seconds": 3.4898241001646966
+  },
+  "D04": {
+    "inputs": [
+      0,
+      1
+    ],
+    "reference": "1",
+    "variant": "0",
+    "compile_seconds": 0.8170861001126468
+  },
+  "D05": {
+    "inputs": [
+      0,
+      1
+    ],
+    "reference": "1",
+    "variant": "2",
+    "compile_seconds": 1.1026596000883728
+  },
+  "D06": {
+    "inputs": [
+      1,
+      1
+    ],
+    "reference": "2",
+    "variant": "1",
+    "compile_seconds": 0.8722520000301301
+  },
+  "W01": {
+    "inputs": [
+      1,
+      1
+    ],
+    "reference": "0",
+    "variant": "2",
+    "compile_seconds": 0.7374768999870867
+  },
+  "W02": {
+    "inputs": [
+      1,
+      1
+    ],
+    "reference": "0",
+    "variant": "1",
+    "compile_seconds": 0.8067273998167366
+  },
+  "W03": {
+    "inputs": [
+      1,
+      1
+    ],
+    "reference": "0",
+    "variant": "-1",
+    "compile_seconds": 0.8353119001258165
+  },
+  "W04": {
+    "inputs": [
+      1,
+      1
+    ],
+    "reference": "0",
+    "variant": "1",
+    "compile_seconds": 0.8292235999833792
+  },
+  "W05": {
+    "inputs": [
+      2,
+      1
+    ],
+    "reference": "1",
+    "variant": "0",
+    "compile_seconds": 0.8071510000154376
+  },
+  "W06": {
+    "inputs": [
+      1,
+      1
+    ],
+    "reference": "0",
+    "variant": "REJECTED",
+    "compile_seconds": 0.7059074998833239
+  },
+  "T01": {
+    "inputs": [
+      1,
+      0,
+      1
+    ],
+    "reference": "[0, 1]",
+    "variant": "[0, 0]",
+    "compile_seconds": 0.8195501000154763
+  },
+  "T02": {
+    "inputs": [
+      1,
+      0,
+      1
+    ],
+    "reference": "[0, 1]",
+    "variant": "[1, 1]",
+    "compile_seconds": 0.8254706000443548
+  },
+  "T03": {
+    "inputs": [
+      1,
+      0,
+      1
+    ],
+    "reference": "[0, 1]",
+    "variant": "[1, 0]",
+    "compile_seconds": 0.8649337000679225
+  },
+  "T04": {
+    "inputs": [
+      1,
+      0,
+      1
+    ],
+    "reference": "[0, 1]",
+    "variant": "[0, 2]",
+    "compile_seconds": 0.8735632000025362
+  },
+  "T05": {
+    "inputs": [
+      1,
+      0,
+      1
+    ],
+    "reference": "[0, 1]",
+    "variant": "[-1, 1]",
+    "compile_seconds": 0.7708145999349654
+  },
+  "T06": {
+    "inputs": [
+      1,
+      0,
+      1
+    ],
+    "reference": "[0, 1]",
+    "variant": "[0, -1]",
+    "compile_seconds": 0.8781290000770241
+  },
+  "T07": {
+    "inputs": [
+      1,
+      0,
+      1
+    ],
+    "reference": "[0, 1]",
+    "variant": "[1, 0]",
+    "compile_seconds": 0.7458562001120299
+  },
+  "T08": {
+    "inputs": [
+      1,
+      999983,
+      1
+    ],
+    "reference": "[0, 999984]",
+    "variant": "[0, 999985]",
+    "compile_seconds": 0.847447199979797
+  }
+}

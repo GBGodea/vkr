@@ -1,0 +1,22 @@
+[
+  {"id":"D01","operation":"deposit","from":"return balance + amount;","to":"return balance - amount;","example":[0,1],"description":"Вычитание вместо сложения"},
+  {"id":"D02","operation":"deposit","from":"return balance + amount;","to":"return balance;","example":[0,1],"description":"Возврат старого баланса"},
+  {"id":"D03","operation":"deposit","from":"return balance + amount;","to":"return balance + amount + 1;","example":[0,1],"description":"Лишняя копейка"},
+  {"id":"D04","operation":"deposit","from":"return balance + amount;","to":"return balance + amount - 1;","example":[0,1],"description":"Потеря копейки"},
+  {"id":"D05","operation":"deposit","from":"return balance + amount;","to":"return balance + 2 * amount;","example":[0,1],"description":"Удвоение суммы"},
+  {"id":"D06","operation":"deposit","from":"return balance + amount;","to":"return amount;","example":[1,1],"description":"Возврат только суммы пополнения"},
+  {"id":"W01","operation":"withdraw","from":"return balance - amount;","to":"return balance + amount;","example":[1,1],"description":"Сложение вместо вычитания"},
+  {"id":"W02","operation":"withdraw","from":"return balance - amount;","to":"return balance;","example":[1,1],"description":"Возврат старого баланса"},
+  {"id":"W03","operation":"withdraw","from":"return balance - amount;","to":"return balance - amount - 1;","example":[1,1],"description":"Списана лишняя копейка"},
+  {"id":"W04","operation":"withdraw","from":"return balance - amount;","to":"return balance - amount + 1;","example":[1,1],"description":"Списано на копейку меньше"},
+  {"id":"W05","operation":"withdraw","from":"return balance - amount;","to":"return 0;","example":[2,1],"description":"Возврат нулевого баланса"},
+  {"id":"W06","operation":"withdraw","from":"amount > balance) throw","to":"amount >= balance) throw","example":[1,1],"description":"Отказ при списании всего остатка"},
+  {"id":"T01","operation":"transfer","from":"withdraw(source, amount), deposit(target, amount)","to":"withdraw(source, amount), target","example":[1,0,1],"description":"Списание без зачисления"},
+  {"id":"T02","operation":"transfer","from":"withdraw(source, amount), deposit(target, amount)","to":"source, deposit(target, amount)","example":[1,0,1],"description":"Зачисление без списания"},
+  {"id":"T03","operation":"transfer","from":"withdraw(source, amount), deposit(target, amount)","to":"deposit(target, amount), withdraw(source, amount)","example":[1,0,1],"description":"Перепутаны возвращаемые балансы"},
+  {"id":"T04","operation":"transfer","from":"withdraw(source, amount), deposit(target, amount)","to":"withdraw(source, amount), deposit(target, amount) + 1","example":[1,0,1],"description":"Зачислена лишняя копейка"},
+  {"id":"T05","operation":"transfer","from":"withdraw(source, amount), deposit(target, amount)","to":"withdraw(source, amount) - 1, deposit(target, amount)","example":[1,0,1],"description":"Списана лишняя копейка"},
+  {"id":"T06","operation":"transfer","from":"withdraw(source, amount), deposit(target, amount)","to":"withdraw(source, amount), target - amount","example":[1,0,1],"description":"Вычитание вместо зачисления"},
+  {"id":"T07","operation":"transfer","from":"withdraw(source, amount), deposit(target, amount)","to":"source, target","example":[1,0,1],"description":"Возврат старых балансов"},
+  {"id":"T08","operation":"transfer","from":"withdraw(source, amount), deposit(target, amount)","to":"withdraw(source, amount), deposit(target, amount) + (target == 999983 ? 1 : 0)","example":[1,999983,1],"description":"Лишняя копейка только при балансе получателя 999983"}
+]

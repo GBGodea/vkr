@@ -1,0 +1,72 @@
+{
+  "date_utc": "2026-12-03T17:04:29.934372+00:00",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "logical_cpus": 12,
+  "java": "java version \"21.0.8\" 2025-07-15 LTS\r\nJava(TM) SE Runtime Environment (build 21.0.8+12-LTS-250)\r\nJava HotSpot(TM) 64-Bit Server VM (build 21.0.8+12-LTS-250, mixed mode, sharing)",
+  "jbmc": "6.9.0 (cbmc-6.9.0)",
+  "dependencies": [
+    "jqwik-api-1.8.5.jar",
+    "jqwik-engine-1.8.5.jar",
+    "junit-platform-console-standalone-1.10.2.jar"
+  ],
+  "repeats": 5,
+  "seeds": [
+    "2026120300",
+    "2026120301",
+    "2026120302",
+    "2026120303",
+    "2026120304",
+    "2026120305",
+    "2026120306",
+    "2026120307",
+    "2026120308",
+    "2026120309"
+  ],
+  "tries_per_seed": 1000,
+  "mutation_timeout": 30,
+  "sequence_timeout": 10,
+  "source_sha256": "8142295d7e6f2afe9fff66084480343f1841772f18e7ffa6894f406c69b0fb34",
+  "fixture_compile_seconds": 1.747764,
+  "lines": {
+    "manual_harnesses": 44,
+    "manual_annotations": 21,
+    "generated_harnesses": 81
+  },
+  "scaling_metadata": {
+    "date_utc": "2026-12-03T17:15:44.906689+00:00",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "logical_cpus": 12,
+    "java": "java version \"21.0.8\" 2025-07-15 LTS\r\nJava(TM) SE Runtime Environment (build 21.0.8+12-LTS-250)\r\nJava HotSpot(TM) 64-Bit Server VM (build 21.0.8+12-LTS-250, mixed mode, sharing)",
+    "jbmc": "6.9.0 (cbmc-6.9.0)",
+    "dependencies": [
+      "jqwik-api-1.8.5.jar",
+      "jqwik-engine-1.8.5.jar",
+      "junit-platform-console-standalone-1.10.2.jar"
+    ],
+    "repeats": 5,
+    "seeds": [
+      "2026120300",
+      "2026120301",
+      "2026120302",
+      "2026120303",
+      "2026120304",
+      "2026120305",
+      "2026120306",
+      "2026120307",
+      "2026120308",
+      "2026120309"
+    ],
+    "tries_per_seed": 1000,
+    "mutation_timeout": 30,
+    "sequence_timeout": 10,
+    "source_sha256": "8142295d7e6f2afe9fff66084480343f1841772f18e7ffa6894f406c69b0fb34",
+    "fixture_compile_seconds": 1.142225,
+    "lines": {
+      "manual_harnesses": 44,
+      "manual_annotations": 21,
+      "generated_harnesses": 81
+    }
+  },
+  "jqwik_seed_zero_repeat_start_utc": "2026-12-03T17:21:42.102057+00:00",
+  "jqwik_seed_zero_replayed_without_database": 23
+}
