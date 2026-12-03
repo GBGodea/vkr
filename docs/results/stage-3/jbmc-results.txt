@@ -1,0 +1,230 @@
+JBMC 6.9.0 (cbmc-6.9.0)
+Run 2026-10-13T09:10:00.632275+00:00
+
+BANK-DEPOSIT-CENTS consistency_run exit=10 status=failure
+command: jbmc com.example.bank.domain.BankArithmetic_deposit_long_long_Verification --classpath bank-application/target/classes;formal-verification-core/target/classes --function com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.preconditions --unwind 8 --unwinding-assertions --json-ui --trace
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.preconditions:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.preconditions:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.preconditions:()V.assertion.1 FAILURE
+
+BANK-DEPOSIT-CENTS proof_run exit=0 status=success
+command: jbmc com.example.bank.domain.BankArithmetic_deposit_long_long_Verification --classpath bank-application/target/classes;formal-verification-core/target/classes --function com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.verify --unwind 8 --unwinding-assertions --json-ui --trace
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.verify:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic.deposit:(JJ)J.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic.deposit:(JJ)J.null-pointer-exception.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.verify:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.verify:()V.assertion.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.verify:()V.null-pointer-exception.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_deposit_long_long_Verification.verify:()V.assertion.2 SUCCESS
+
+BANK-TRANSFER-CENTS consistency_run exit=10 status=failure
+command: jbmc com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification --classpath bank-application/target/classes;formal-verification-core/target/classes --function com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.preconditions --unwind 8 --unwinding-assertions --json-ui --trace
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.preconditions:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.preconditions:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.preconditions:()V.assertion.1 FAILURE
+
+BANK-TRANSFER-CENTS proof_run exit=0 status=success
+command: jbmc com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification --classpath bank-application/target/classes;formal-verification-core/target/classes --function com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify --unwind 8 --unwinding-assertions --json-ui --trace
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic.deposit:(JJ)J.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic.deposit:(JJ)J.null-pointer-exception.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.null-pointer-exception.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.array-create-negative-size.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.null-pointer-exception.3 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.array-index-out-of-bounds-low.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.array-index-out-of-bounds-high.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.null-pointer-exception.4 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.array-index-out-of-bounds-low.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic.transfer:(JJJ)[J.array-index-out-of-bounds-high.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic.withdraw:(JJ)J.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic.withdraw:(JJ)J.null-pointer-exception.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.assertion.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.3 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.4 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.5 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.assertion.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.6 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.3 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.3 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.7 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.4 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.4 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.8 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.assertion.3 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.5 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.5 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.10 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.6 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.6 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.11 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.7 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.7 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.12 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.8 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.8 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.13 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.assertion.4 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.14 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.15 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.10 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.10 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.16 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.11 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.11 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.17 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-low.12 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.array-index-out-of-bounds-high.12 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.null-pointer-exception.18 SUCCESS
+java::com.example.bank.domain.BankArithmetic_transfer_long_long_long_Verification.verify:()V.assertion.5 SUCCESS
+
+BANK-WITHDRAW-CENTS consistency_run exit=10 status=failure
+command: jbmc com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification --classpath bank-application/target/classes;formal-verification-core/target/classes --function com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.preconditions --unwind 8 --unwinding-assertions --json-ui --trace
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.preconditions:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.preconditions:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.preconditions:()V.assertion.1 FAILURE
+
+BANK-WITHDRAW-CENTS proof_run exit=0 status=success
+command: jbmc com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification --classpath bank-application/target/classes;formal-verification-core/target/classes --function com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.verify --unwind 8 --unwinding-assertions --json-ui --trace
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.verify:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::com.example.bank.domain.BankArithmetic.withdraw:(JJ)J.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic.withdraw:(JJ)J.null-pointer-exception.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.verify:()V.null-pointer-exception.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.verify:()V.assertion.1 SUCCESS
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.verify:()V.null-pointer-exception.2 SUCCESS
+java::com.example.bank.domain.BankArithmetic_withdraw_long_long_Verification.verify:()V.assertion.2 SUCCESS
+
+DEMO-BROKEN-WITHDRAW consistency_run exit=10 status=failure
+command: jbmc examples.Stage3Examples_brokenWithdraw_long_long_Verification --classpath target/stage3-examples/classes;formal-verification-core/target/classes --function examples.Stage3Examples_brokenWithdraw_long_long_Verification.preconditions --unwind 8 --unwinding-assertions --json-ui --trace
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.preconditions:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.preconditions:()V.null-pointer-exception.1 SUCCESS
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.preconditions:()V.assertion.1 FAILURE
+
+DEMO-BROKEN-WITHDRAW proof_run exit=10 status=failure
+command: jbmc examples.Stage3Examples_brokenWithdraw_long_long_Verification --classpath target/stage3-examples/classes;formal-verification-core/target/classes --function examples.Stage3Examples_brokenWithdraw_long_long_Verification.verify --unwind 8 --unwinding-assertions --json-ui --trace
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.verify:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.verify:()V.null-pointer-exception.1 SUCCESS
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.verify:()V.assertion.1 FAILURE
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.verify:()V.null-pointer-exception.2 SUCCESS
+java::examples.Stage3Examples_brokenWithdraw_long_long_Verification.verify:()V.assertion.2 SUCCESS
+
+DEMO-CONTRADICTORY-PRECONDITIONS consistency_run exit=0 status=success
+command: jbmc examples.Stage3Examples_impossible_long_Verification --classpath target/stage3-examples/classes;formal-verification-core/target/classes --function examples.Stage3Examples_impossible_long_Verification.preconditions --unwind 8 --unwinding-assertions --json-ui --trace
+java::examples.Stage3Examples_impossible_long_Verification.preconditions:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::examples.Stage3Examples_impossible_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::examples.Stage3Examples_impossible_long_Verification.preconditions:()V.null-pointer-exception.1 SUCCESS
+java::examples.Stage3Examples_impossible_long_Verification.preconditions:()V.assertion.1 SUCCESS
+
+DEMO-PRECONDITION-OUTSIDE-BOUNDS consistency_run exit=0 status=success
+command: jbmc examples.Stage3Examples_outsideBounds_long_Verification --classpath target/stage3-examples/classes;formal-verification-core/target/classes --function examples.Stage3Examples_outsideBounds_long_Verification.preconditions --unwind 8 --unwinding-assertions --json-ui --trace
+java::examples.Stage3Examples_outsideBounds_long_Verification.preconditions:()V.1 SUCCESS
+array-create-negative-size.1 SUCCESS
+array-create-negative-size.2 SUCCESS
+array-create-negative-size.3 SUCCESS
+array-create-negative-size.4 SUCCESS
+array-create-negative-size.5 SUCCESS
+array-create-negative-size.6 SUCCESS
+array-create-negative-size.7 SUCCESS
+array-create-negative-size.8 SUCCESS
+array-create-negative-size.9 SUCCESS
+java::examples.Stage3Examples_outsideBounds_long_Verification.<clinit>:()V.null-pointer-exception.1 SUCCESS
+java::examples.Stage3Examples_outsideBounds_long_Verification.preconditions:()V.null-pointer-exception.1 SUCCESS
+java::examples.Stage3Examples_outsideBounds_long_Verification.preconditions:()V.assertion.1 SUCCESS
