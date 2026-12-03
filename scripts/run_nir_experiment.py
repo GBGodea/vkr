@@ -101,7 +101,9 @@ def junit_command(approach, method, index, classpath):
     selector = f"experiment.{test_class}#{method}"
     if approach == "jqwik":
         selector += "(long,long,long)" if method == "transfer" else "(long,long)"
-    return ["java", "-Dfile.encoding=UTF-8", "-cp", classpath, "org.junit.platform.console.ConsoleLauncher",
+    # Keep jqwik's saved counterexamples from influencing a measured run after warmup.
+    return ["java", "-Dfile.encoding=UTF-8", "-Djqwik.database=", "-cp", classpath,
+            "org.junit.platform.console.ConsoleLauncher",
             "execute", "--disable-banner", "--disable-ansi-colors", "--details=summary", "--fail-if-no-tests",
             "--include-engine", ENGINES[approach], "--select-method", selector]
 
