@@ -110,7 +110,7 @@ def main():
     length = scaling_figure(scaling, metadata, output, "length", "length",
                             "Число операций при максимуме 10 000 копеек", "jbmc-sequence-length")
     ranges = scaling_figure(scaling, metadata, output, "range", "domain_max",
-                            "Максимальный баланс при четырёх операциях, коп.", "jbmc-domain-range")
+                            "Максимальный баланс при трёх операциях, коп.", "jbmc-domain-range")
     date = metadata["date_utc"].removesuffix("+00:00") + " UTC"
     report = ["# Результаты эксперимента НИР", "", f"Запуск: {date}. Платформа: {metadata['platform']}.",
               f"JBMC {metadata['jbmc']}. JUnit и jqwik: {', '.join(metadata['dependencies'])}.", "",
@@ -127,7 +127,7 @@ def main():
                    "затем по методу. Время обнаружения рассчитано только по прогонам, завершившимся обнаружением. "
                    "Разный набор обнаруженных вариантов влияет на сопоставимость этих времён. Прогрев исключён.",
                    "", "## Масштабирование", ""])
-    for heading, data in [("Длина при фиксированном диапазоне", length), ("Диапазон при длине 4", ranges)]:
+    for heading, data in [("Длина при фиксированном диапазоне", length), ("Диапазон при длине 3", ranges)]:
         report.extend([f"### {heading}", "", "| Значение | Медиана, с | Успех | Таймаут | Другой статус |",
                        "|---:|---:|---:|---:|---:|"])
         for x, value, success, timeout, other in data:

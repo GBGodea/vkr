@@ -23,7 +23,7 @@ ENGINES = {"JUnit": "junit-jupiter", "jqwik": "jqwik"}
 CAPS = (100, 10_000, 1_000_000, 100_000_000, 10**12)
 DEPTHS = (1, 2, 4, 8, 16)
 DEPTH_CAP = 10**4
-RANGE_DEPTH = 4
+RANGE_DEPTH = 3
 
 
 def write_json(path, data):
